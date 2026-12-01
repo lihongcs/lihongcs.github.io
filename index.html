@@ -218,6 +218,25 @@
         .paper-title { font-size: var(--type-subhead); font-weight: 680; line-height: 1.35; margin: 0; }
         .paper-authors { color: var(--secondary-text); font-size: 1rem; margin: .32rem 0 0; max-width: 86ch; }
         .paper-authors strong { color: var(--text-color); font-weight: 680; }
+        .experience-entry {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: .75rem clamp(1rem, 3vw, 2.25rem);
+            color: var(--text-color);
+            text-decoration: none;
+        }
+        .experience-entry img {
+            display: block;
+            width: clamp(8rem, 19vw, 13rem);
+            height: auto;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            background: var(--surface-color);
+        }
+        .experience-name { display: block; font-size: var(--type-subhead); font-weight: 680; }
+        .experience-entry:hover .experience-name { text-decoration: underline; }
+        .experience-dates { color: var(--secondary-text); font-variant-numeric: tabular-nums; }
         .acknowledgment {
             margin-top: clamp(2.5rem, 6vw, 4.25rem);
             max-width: 73ch;
@@ -247,6 +266,7 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#datasets">Datasets</a></li>
             <li><a href="#publications">Publications</a></li>
+            <li><a href="#experience">Experience</a></li>
         </ul>
         <a href="mailto:hong_li@sjtu.edu.cn">hong_li@sjtu.edu.cn</a>
     </nav>
@@ -543,6 +563,17 @@
         </div>
 
     </div>
+    </section>
+
+    <section class="home-section" id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <a class="experience-entry" href="https://www.robbyant.com/">
+            <img src="./images/robbyant.png" width="320" height="132" loading="lazy" alt="">
+            <span>
+                <span class="experience-name">RobbyAnt</span>
+                <span class="experience-dates"><time datetime="2026-05">2026.05</time> – <time datetime="2026-12">2026.12</time></span>
+            </span>
+        </a>
     </section>
 
     <div class="acknowledgment">
