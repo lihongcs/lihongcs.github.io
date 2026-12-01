@@ -221,10 +221,11 @@
         .experience-list {
             display: grid;
             grid-template-columns: max-content max-content minmax(0, 1fr);
-            gap: 1.25rem clamp(.5rem, 3vw, 2.25rem);
+            row-gap: clamp(2.5rem, 5vw, 3.5rem);
+            column-gap: clamp(1rem, 4.5vw, 4rem);
             list-style: none;
             margin: 0;
-            padding: 0;
+            padding: clamp(.5rem, 1.5vw, 1rem) 0 0;
         }
         .experience-entry {
             display: grid;
@@ -235,7 +236,7 @@
         .experience-entry img {
             display: block;
             justify-self: end;
-            width: min(100%, 9rem);
+            width: min(100%, 24vw, 9rem);
             height: auto;
         }
         .experience-name { font-size: clamp(1rem, 3.5vw, var(--type-subhead)); font-weight: 680; }
