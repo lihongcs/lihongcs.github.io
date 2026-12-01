@@ -218,12 +218,19 @@
         .paper-title { font-size: var(--type-subhead); font-weight: 680; line-height: 1.35; margin: 0; }
         .paper-authors { color: var(--secondary-text); font-size: 1rem; margin: .32rem 0 0; max-width: 86ch; }
         .paper-authors strong { color: var(--text-color); font-weight: 680; }
-        .experience-entry {
+        .experience-list {
             display: grid;
             grid-template-columns: max-content max-content minmax(0, 1fr);
-            align-items: center;
-            column-gap: clamp(.5rem, 3vw, 2.25rem);
+            gap: 1.25rem clamp(.5rem, 3vw, 2.25rem);
+            list-style: none;
             margin: 0;
+            padding: 0;
+        }
+        .experience-entry {
+            display: grid;
+            grid-column: 1 / -1;
+            grid-template-columns: subgrid;
+            align-items: center;
         }
         .experience-entry img {
             display: block;
@@ -567,11 +574,18 @@
 
     <section class="home-section" id="experience" aria-labelledby="experience-heading">
         <h2 id="experience-heading">Experience</h2>
-        <p class="experience-entry">
-            <span class="experience-dates"><time datetime="2026-05">2026.05</time> – <time datetime="2026-12">2026.12</time></span>
-            <strong class="experience-name">RobbyAnt</strong>
-            <img src="./images/robbyant.svg" width="1100" height="306" alt="">
-        </p>
+        <ul class="experience-list">
+            <li class="experience-entry">
+                <span class="experience-dates"><time datetime="2026-12">2026.12</time> – Now</span>
+                <strong class="experience-name">DYNA</strong>
+                <img src="./images/dyna.svg" width="339" height="72" alt="">
+            </li>
+            <li class="experience-entry">
+                <span class="experience-dates"><time datetime="2026-05">2026.05</time> – <time datetime="2026-12">2026.12</time></span>
+                <strong class="experience-name">RobbyAnt</strong>
+                <img src="./images/robbyant.svg" width="1100" height="306" alt="">
+            </li>
+        </ul>
     </section>
 
     <div class="acknowledgment">
