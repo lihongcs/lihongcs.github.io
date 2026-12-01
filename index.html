@@ -220,7 +220,7 @@
         .paper-authors strong { color: var(--text-color); font-weight: 680; }
         .experience-list {
             display: grid;
-            grid-template-columns: max-content max-content minmax(0, 1fr);
+            grid-template-columns: max-content minmax(0, 1fr) min(20%, 9rem);
             row-gap: clamp(2.5rem, 5vw, 3.5rem);
             column-gap: clamp(1rem, 4.5vw, 4rem);
             list-style: none;
@@ -239,7 +239,12 @@
             width: min(100%, 24vw, 9rem);
             height: auto;
         }
-        .experience-name { font-size: clamp(1rem, 3.5vw, var(--type-subhead)); font-weight: 680; }
+        .experience-name {
+            font-size: clamp(1rem, 3.5vw, var(--type-subhead));
+            font-weight: 680;
+            line-height: 1.35;
+            text-wrap: pretty;
+        }
         .experience-dates {
             font-size: clamp(.8125rem, 3vw, var(--type-body));
             color: var(--secondary-text);
@@ -260,6 +265,13 @@
         }
         @media (max-width: 620px) {
             .paper { grid-template-columns: minmax(0, 1fr); }
+            .experience-list {
+                grid-template-columns: minmax(0, 1fr) min(24vw, 7rem);
+                column-gap: 1.25rem;
+            }
+            .experience-entry { row-gap: .375rem; }
+            .experience-dates, .experience-name { grid-column: 1; }
+            .experience-entry img { grid-column: 2; grid-row: 1 / span 2; }
         }
         @media (max-width: 420px) {
             .project-preview-tools button { padding-inline: .5rem; }
@@ -578,12 +590,12 @@
         <ul class="experience-list">
             <li class="experience-entry">
                 <span class="experience-dates"><time datetime="2026-12">2026.12</time> – Now</span>
-                <strong class="experience-name">DYNA</strong>
+                <strong class="experience-name">Applied Researcher Intern @&nbsp;DYNA</strong>
                 <img src="./images/dyna.svg" width="339" height="72" alt="">
             </li>
             <li class="experience-entry">
                 <span class="experience-dates"><time datetime="2026-05">2026.05</time> – <time datetime="2026-12">2026.12</time></span>
-                <strong class="experience-name">RobbyAnt</strong>
+                <strong class="experience-name">Embodied Intelligence Algorithm Intern @&nbsp;RobbyAnt</strong>
                 <img src="./images/robbyant.svg" width="1100" height="306" alt="">
             </li>
         </ul>
