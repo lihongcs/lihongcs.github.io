@@ -219,24 +219,24 @@
         .paper-authors { color: var(--secondary-text); font-size: 1rem; margin: .32rem 0 0; max-width: 86ch; }
         .paper-authors strong { color: var(--text-color); font-weight: 680; }
         .experience-entry {
-            display: inline-flex;
+            display: grid;
+            grid-template-columns: max-content max-content minmax(0, 1fr);
             align-items: center;
-            flex-wrap: wrap;
-            gap: .75rem clamp(1rem, 3vw, 2.25rem);
-            color: var(--text-color);
-            text-decoration: none;
+            column-gap: clamp(.5rem, 3vw, 2.25rem);
+            margin: 0;
         }
         .experience-entry img {
             display: block;
-            width: clamp(8rem, 19vw, 13rem);
+            justify-self: end;
+            width: min(100%, 9rem);
             height: auto;
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            background: var(--surface-color);
         }
-        .experience-name { display: block; font-size: var(--type-subhead); font-weight: 680; }
-        .experience-entry:hover .experience-name { text-decoration: underline; }
-        .experience-dates { color: var(--secondary-text); font-variant-numeric: tabular-nums; }
+        .experience-name { font-size: clamp(1rem, 3.5vw, var(--type-subhead)); font-weight: 680; }
+        .experience-dates {
+            font-size: clamp(.8125rem, 3vw, var(--type-body));
+            color: var(--secondary-text);
+            font-variant-numeric: tabular-nums;
+        }
         .acknowledgment {
             margin-top: clamp(2.5rem, 6vw, 4.25rem);
             max-width: 73ch;
@@ -567,13 +567,11 @@
 
     <section class="home-section" id="experience" aria-labelledby="experience-heading">
         <h2 id="experience-heading">Experience</h2>
-        <a class="experience-entry" href="https://www.robbyant.com/">
-            <img src="./images/robbyant.png" width="320" height="132" loading="lazy" alt="">
-            <span>
-                <span class="experience-name">RobbyAnt</span>
-                <span class="experience-dates"><time datetime="2026-05">2026.05</time> – <time datetime="2026-12">2026.12</time></span>
-            </span>
-        </a>
+        <p class="experience-entry">
+            <span class="experience-dates"><time datetime="2026-05">2026.05</time> – <time datetime="2026-12">2026.12</time></span>
+            <strong class="experience-name">RobbyAnt</strong>
+            <img src="./images/robbyant.svg" width="1100" height="306" alt="">
+        </p>
     </section>
 
     <div class="acknowledgment">
